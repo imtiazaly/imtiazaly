@@ -14,21 +14,18 @@
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 &nbsp;
-<a href="mailto:imtiazali17314@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Get_in_Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
-&nbsp;
 <img src="https://img.shields.io/badge/Location-Pakistan_🇵🇰-24292e?style=for-the-badge" alt="Location" />
 
 </div>
 
+<hr/>
 <br/>
 
 <h2>About Me</h2>
 
 <div>
 
-  → I am a full stack developer from Pakistan.
+  → I am a full stack developer from Pakistan PK.
 
   → I build websites and web apps.
 
@@ -42,6 +39,7 @@
 
 </div>
 
+<hr/>
 <br/>
 
 <h2>Tech Stack</h2>
@@ -49,7 +47,7 @@
 <table align="center">
   <tr>
     <td width="50%" valign="top">
-      <h4>Frontend</h4>
+      <h3>Frontend</h3>
       <ul>
         <li><strong>Frameworks and Libraries:</strong> React.js, Vue.js, Inertia.js</li>
         <li><strong>Languages:</strong> TypeScript, JavaScript</li>
@@ -60,7 +58,7 @@
       </p>
     </td>
     <td width="50%" valign="top">
-      <h4>Backend and Databases</h4>
+      <h3>Backend and Databases</h3>
       <ul>
         <li><strong>Frameworks:</strong> Node.js, Express.js, Laravel, PHP</li>
         <li><strong>Databases:</strong> PostgreSQL, MySQL</li>
@@ -74,7 +72,7 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>Mobile and Desktop</h4>
+      <h3>Mobile and Desktop</h3>
       <ul>
         <li><strong>Mobile Apps:</strong> React Native, Expo (Android and iOS)</li>
         <li><strong>Desktop Apps:</strong> Electron.js</li>
@@ -84,7 +82,7 @@
       </p>
     </td>
     <td width="50%" valign="top">
-      <h4>Testing and Tools</h4>
+      <h3>Testing and Tools</h3>
       <ul>
         <li><strong>Testing:</strong> Postman, Playwright (Page Object Model)</li>
         <li><strong>Version Control:</strong> Git, GitHub</li>
@@ -97,22 +95,7 @@
   </tr>
 </table>
 
-<br/>
-
-<h2>How I Work</h2>
-
-<div>
-
-I keep my code easy to read.
-
-I use TypeScript to catch mistakes early.
-
-I test my work before I call it done.
-
-My pages work on small and large screens.
-
-</div>
-
+<hr/>
 <br/>
 
 <h2>GitHub Activity</h2>
@@ -120,21 +103,16 @@ My pages work on small and large screens.
 <div align="center">
   <img width="49%" src="https://github-readme-stats.vercel.app/api?username=imtiazaly&show_icons=true&count_private=true&hide_border=true&title_color=58a6ff&icon_color=39d353&text_color=c9d1d9&bg_color=0d1117" alt="GitHub Stats" />
   &nbsp;
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs?username=imtiazaly&show_icons=true&layout=compact&hide_border=true&title_color=58a6ff&text_color=c9d1d9&icon_color=39d353&bg_color=0d1117" alt="Top Languages" />
+   <img width="49%" src="https://streak-stats.demolab.com/?user=imtiazaly&theme=dark&hide_border=true&background=0D1117&ring=58A6FF&fire=39D353&currStreakLabel=58A6FF" alt="GitHub Streak" />
 </div>
-
-<br/>
 
 <div align="center">
-  <img width="60%" src="https://streak-stats.demolab.com/?user=imtiazaly&theme=dark&hide_border=true&background=0D1117&ring=58A6FF&fire=39D353&currStreakLabel=58A6FF" alt="GitHub Streak" />
+   <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs?username=imtiazaly&show_icons=true&layout=compact&hide_border=true&title_color=58a6ff&text_color=c9d1d9&icon_color=39d353&bg_color=0d1117" alt="Top Languages" />
+  &nbsp;
+  <img width="49%" src="https://github-readme-activity-graph.vercel.app/graph?username=imtiazaly&theme=github-compact&hide_border=true&area=true&bg_color=0d1117&color=c9d1d9&line=58a6ff&point=39d353" alt="Contribution Graph" />
 </div>
 
-<br/>
-
-<div align="center">
-  <img width="99%" src="https://github-readme-activity-graph.vercel.app/graph?username=imtiazaly&theme=github-compact&hide_border=true&area=true&bg_color=0d1117&color=c9d1d9&line=58a6ff&point=39d353" alt="Contribution Graph" />
-</div>
-
+<hr/>
 <br/>
 
 <h2>Contact</h2>
@@ -159,8 +137,8 @@ You can reach me on LinkedIn, by email, or through my portfolio.
   <img src="https://img.shields.io/badge/Website-imtiazali.dev-0969da?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website" />
 </a>
 &nbsp;
-<a href="mailto:imtiazali17314@gmail.com">
-  <img src="https://img.shields.io/badge/Email-imtiazali17314@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+<a href="mailto:imtiyazalye@gmail.com">
+  <img src="https://img.shields.io/badge/Email-imtiyazalye@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
 
 </div>
