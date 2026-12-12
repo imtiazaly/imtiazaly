@@ -1,146 +1,19 @@
-<div align="center">
+<p align="center">
+  <img src="./banner.svg" alt="Imtiaz Ali - Full Stack Developer" width="100%" />
+</p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0969da,100:39d353&height=220&section=header&text=Imtiaz%20Ali&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer&descSize=20&descAlignY=60" alt="Imtiaz Ali" />
+<p align="center">
+  <a href="https://www.imtiazali.dev">Website</a> &nbsp;|&nbsp;
+  <a href="https://www.linkedin.com/in/imtiaz-ali-79476a385/">LinkedIn</a> &nbsp;|&nbsp;
+  <a href="mailto:imtiazali17314@gmail.com">Email</a>
+</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1500&color=58A6FF&center=true&vCenter=true&width=640&height=45&lines=I+build+web+apps+with+React+and+Vue.js;I+work+with+Laravel+and+Node.js;I+build+mobile+apps+with+React+Native;I+am+still+learning+every+day" alt="Typing intro" />
+### Full-stack systems built for web, mobile, and desktop
 
-<br/>
+I'm a full stack developer from Pakistan building web applications with React, Vue.js, Laravel, and Node.js, mobile apps with React Native and Expo, and desktop apps with Electron.js — backed by TypeScript and automated testing with Playwright.
 
-<a href="https://www.imtiazali.dev" target="_blank">
-  <img src="https://img.shields.io/badge/Portfolio-imtiazali.dev-0969da?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" />
-</a>
-&nbsp;
-<a href="https://www.linkedin.com/in/imtiaz-ali-79476a385/" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-&nbsp;
-<img src="https://img.shields.io/badge/Location-Pakistan_🇵🇰-24292e?style=for-the-badge" alt="Location" />
+### Engineering activity
 
-</div>
-
-<hr/>
-<br/>
-
-<h2>About Me</h2>
-
-<div>
-
-  → I am a full stack developer from Pakistan PK.
-
-  → I build websites and web apps.
-
-  → I build mobile apps with React Native and Expo.
-
-  → I build desktop apps with Electron.js.
-
-  → I write tests with Playwright and Postman.
-  
-  → I like to learn by building real projects.
-
-</div>
-
-<hr/>
-<br/>
-
-<h2>Tech Stack</h2>
-
-<table align="center">
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Frontend</h3>
-      <ul>
-        <li><strong>Frameworks and Libraries:</strong> React.js, Vue.js, Inertia.js</li>
-        <li><strong>Languages:</strong> TypeScript, JavaScript</li>
-        <li><strong>Styling:</strong> Tailwind CSS, Bootstrap</li>
-      </ul>
-      <p>
-        <img src="https://skillicons.dev/icons?i=react,vue,ts,js,tailwind,bootstrap" alt="Frontend Stack" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Backend and Databases</h3>
-      <ul>
-        <li><strong>Frameworks:</strong> Node.js, Express.js, Laravel, PHP</li>
-        <li><strong>Databases:</strong> PostgreSQL, MySQL</li>
-        <li><strong>Work:</strong> REST APIs, authentication, database design</li>
-      </ul>
-      </br>
-      <p>
-        <img src="https://skillicons.dev/icons?i=nodejs,express,laravel,php,postgres,mysql" alt="Backend Stack" />
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Mobile and Desktop</h3>
-      <ul>
-        <li><strong>Mobile Apps:</strong> React Native, Expo (Android and iOS)</li>
-        <li><strong>Desktop Apps:</strong> Electron.js</li>
-      </ul>
-      <p>
-        <img src="https://skillicons.dev/icons?i=react,electron" alt="Mobile and Desktop Stack" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Testing and Tools</h3>
-      <ul>
-        <li><strong>Testing:</strong> Postman, Playwright (Page Object Model)</li>
-        <li><strong>Version Control:</strong> Git, GitHub</li>
-        <li><strong>Editor:</strong> VS Code</li>
-      </ul>
-      <p>
-        <img src="https://skillicons.dev/icons?i=postman,git,github,vscode" alt="Tooling Stack" />
-      </p>
-    </td>
-  </tr>
-</table>
-
-<hr/>
-<br/>
-
-<h2>GitHub Activity</h2>
-
-<div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=imtiazaly&show_icons=true&count_private=true&hide_border=true&title_color=58a6ff&icon_color=39d353&text_color=c9d1d9&bg_color=0d1117" alt="GitHub Stats" />
-  &nbsp;
-   <img width="49%" src="https://streak-stats.demolab.com/?user=imtiazaly&theme=dark&hide_border=true&background=0D1117&ring=58A6FF&fire=39D353&currStreakLabel=58A6FF" alt="GitHub Streak" />
-</div>
-
-<div align="center">
-   <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs?username=imtiazaly&show_icons=true&layout=compact&hide_border=true&title_color=58a6ff&text_color=c9d1d9&icon_color=39d353&bg_color=0d1117" alt="Top Languages" />
-  &nbsp;
-  <img width="49%" src="https://github-readme-activity-graph.vercel.app/graph?username=imtiazaly&theme=github-compact&hide_border=true&area=true&bg_color=0d1117&color=c9d1d9&line=58a6ff&point=39d353" alt="Contribution Graph" />
-</div>
-
-<hr/>
-<br/>
-
-<h2>Contact</h2>
-
-<div>
-
-I am open to full stack developer roles and mobile app work.
-
-You can reach me on LinkedIn, by email, or through my portfolio.
-
-<br/>
-
-</div>
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/imtiaz-ali-79476a385/" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-Imtiaz_Ali-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-&nbsp;
-<a href="https://www.imtiazali.dev" target="_blank">
-  <img src="https://img.shields.io/badge/Website-imtiazali.dev-0969da?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website" />
-</a>
-&nbsp;
-<a href="mailto:imtiyazalye@gmail.com">
-  <img src="https://img.shields.io/badge/Email-imtiyazalye@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
-
-</div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:39d353,100:0969da&height=120&section=footer" alt="Footer" />
+<p align="center">
+  <img src="./engineering_activity.svg" alt="Engineering Activity" width="100%" />
+</p>
